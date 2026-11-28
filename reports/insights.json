@@ -1,14 +1,35 @@
 {
- "at": "2026-11-28T07:53:24.305945+00:00",
+ "at": "2026-11-28T16:56:20.529764+00:00",
  "account": {
   "id": "17841471920376046",
   "followers_count": 13,
   "follows_count": 1,
-  "media_count": 18,
+  "media_count": 19,
   "username": "anek.arthi"
  },
  "online_followers": {},
  "posts": [
+  {
+   "id": "18128099575898646",
+   "caption": "जो आज थक कर रुकने ही वाला है, ये रील उसे भेज दो।\n\nराह शब्द में बस एक 'त' जोड़ो, ",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgSVtuCk6NH/",
+   "timestamp": "2026-11-28T13:15:54+0000",
+   "insights": {
+    "views": 157,
+    "reach": 0,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17883250389628026",
    "caption": "जो खुद को भीड़ में बस एक चेहरा समझता है, ये रील उसे भेज दो।\n\nजन से जान बनने में ",
@@ -19,7 +40,7 @@
    "permalink": "https://www.instagram.com/reel/DgPw5ZwAQQY/",
    "timestamp": "2026-11-27T13:15:43+0000",
    "insights": {
-    "views": 143,
+    "views": 148,
     "reach": 0,
     "likes": 2,
     "comments": 0,
