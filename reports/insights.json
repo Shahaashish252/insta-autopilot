@@ -1,14 +1,35 @@
 {
- "at": "2026-11-30T08:29:24.115881+00:00",
+ "at": "2026-11-30T21:36:21.108941+00:00",
  "account": {
   "id": "17841471920376046",
   "followers_count": 13,
   "follows_count": 1,
-  "media_count": 20,
+  "media_count": 21,
   "username": "anek.arthi"
  },
  "online_followers": {},
  "posts": [
+  {
+   "id": "18100359542138502",
+   "caption": "जो आज खुद को हर तरफ़ से रुका हुआ महसूस कर रहा है, ये रील उसे भेज दो।\n\nशब्द है 'थ",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgXfSBXjcZ6/",
+   "timestamp": "2026-11-30T13:15:33+0000",
+   "insights": {
+    "views": 117,
+    "reach": 0,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18035582903859844",
    "caption": "जिसे लोग आज भी उसकी एक गलती से जज करते हैं, ये रील उसे भेज दो।\n\nशब्द है 'दागी'। ",
@@ -19,7 +40,7 @@
    "permalink": "https://www.instagram.com/reel/DgU6feKkVlk/",
    "timestamp": "2026-11-29T13:15:41+0000",
    "insights": {
-    "views": 470,
+    "views": 483,
     "reach": 0,
     "likes": 6,
     "comments": 0,
