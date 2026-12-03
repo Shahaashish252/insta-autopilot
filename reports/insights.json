@@ -1,14 +1,35 @@
 {
- "at": "2026-12-03T10:29:10.606003+00:00",
+ "at": "2026-12-03T22:16:49.219541+00:00",
  "account": {
   "id": "17841471920376046",
   "followers_count": 13,
   "follows_count": 1,
-  "media_count": 23,
+  "media_count": 24,
   "username": "anek.arthi"
  },
  "online_followers": {},
  "posts": [
+  {
+   "id": "17902614579394029",
+   "caption": "जो बार-बार एक ही मोड़ पर रुक जाता है, ये रील उसे भेज दो।\n\nरुक और रुख, बस एक अक्ष",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgfNqxkCZaj/",
+   "timestamp": "2026-12-03T13:15:37+0000",
+   "insights": {
+    "views": 104,
+    "reach": 0,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17959582656282625",
    "caption": "जो हर राज़ सबको बता देता है, ये रील उसे भेज दो।\n\nराज़ से सिर्फ़ एक बिंदी हटाओ, औ",
@@ -19,7 +40,7 @@
    "permalink": "https://www.instagram.com/reel/Dgco4HrEclk/",
    "timestamp": "2026-12-02T13:15:37+0000",
    "insights": {
-    "views": 148,
+    "views": 152,
     "reach": 0,
     "likes": 1,
     "comments": 0,
