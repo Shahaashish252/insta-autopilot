@@ -1,14 +1,35 @@
 {
- "at": "2026-12-04T11:40:44.277020+00:00",
+ "at": "2026-12-04T13:55:04.510825+00:00",
  "account": {
   "id": "17841471920376046",
   "followers_count": 12,
   "follows_count": 1,
-  "media_count": 24,
+  "media_count": 25,
   "username": "anek.arthi"
  },
  "online_followers": {},
  "posts": [
+  {
+   "id": "18206392894389780",
+   "caption": "जो हालात की वजह से खुद को मजबूर समझते हैं, ये रील उन्हें भेज दो।\n\nमजबूर शब्द में",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dghydg-CT59/",
+   "timestamp": "2026-12-04T13:15:34+0000",
+   "insights": {
+    "views": 25,
+    "reach": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17902614579394029",
    "caption": "जो बार-बार एक ही मोड़ पर रुक जाता है, ये रील उसे भेज दो।\n\nरुक और रुख, बस एक अक्ष",
