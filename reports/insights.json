@@ -1,14 +1,35 @@
 {
- "at": "2026-12-05T07:52:38.471181+00:00",
+ "at": "2026-12-05T17:16:36.230464+00:00",
  "account": {
   "id": "17841471920376046",
   "followers_count": 12,
   "follows_count": 1,
-  "media_count": 25,
+  "media_count": 26,
   "username": "anek.arthi"
  },
  "online_followers": {},
  "posts": [
+  {
+   "id": "18068263310799562",
+   "caption": "जिसे रंग को लेकर कभी ताना मिला है, ये रील उसे भेज दो।\n\nरंग में से सिर्फ़ एक बिंद",
+   "comments_count": 0,
+   "like_count": 11,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgkXRZNGcO_/",
+   "timestamp": "2026-12-05T13:15:47+0000",
+   "insights": {
+    "views": 412,
+    "reach": 0,
+    "likes": 11,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18206392894389780",
    "caption": "जो हालात की वजह से खुद को मजबूर समझते हैं, ये रील उन्हें भेज दो।\n\nमजबूर शब्द में",
@@ -19,7 +40,7 @@
    "permalink": "https://www.instagram.com/reel/Dghydg-CT59/",
    "timestamp": "2026-12-04T13:15:34+0000",
    "insights": {
-    "views": 116,
+    "views": 121,
     "reach": 0,
     "likes": 3,
     "comments": 0,
@@ -439,7 +460,7 @@
    "permalink": "https://www.instagram.com/reel/DfhTyapkpPd/",
    "timestamp": "2026-11-09T12:16:24+0000",
    "insights": {
-    "views": 271,
+    "views": 272,
     "reach": 0,
     "likes": 14,
     "comments": 0,
