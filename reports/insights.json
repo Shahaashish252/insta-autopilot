@@ -1,14 +1,35 @@
 {
- "at": "2026-12-06T10:55:45.843619+00:00",
+ "at": "2026-12-06T13:34:24.651562+00:00",
  "account": {
   "id": "17841471920376046",
   "followers_count": 12,
   "follows_count": 1,
-  "media_count": 26,
+  "media_count": 27,
   "username": "anek.arthi"
  },
  "online_followers": {},
  "posts": [
+  {
+   "id": "17876573436641773",
+   "caption": "जो अंदर से अब भी किसी पुराने घाव से जूझ रहा है, ये रील उसे भेज दो।\n\nघाव शब्द में",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dgm8DqtjB3Y/",
+   "timestamp": "2026-12-06T13:15:36+0000",
+   "insights": {
+    "views": 2,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "18068263310799562",
    "caption": "जिसे रंग को लेकर कभी ताना मिला है, ये रील उसे भेज दो।\n\nरंग में से सिर्फ़ एक बिंद",
@@ -19,7 +40,7 @@
    "permalink": "https://www.instagram.com/reel/DgkXRZNGcO_/",
    "timestamp": "2026-12-05T13:15:47+0000",
    "insights": {
-    "views": 1192,
+    "views": 1201,
     "reach": 0,
     "likes": 20,
     "comments": 0,
