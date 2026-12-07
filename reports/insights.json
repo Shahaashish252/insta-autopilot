@@ -1,14 +1,35 @@
 {
- "at": "2026-12-07T08:19:50.009538+00:00",
+ "at": "2026-12-07T22:03:29.104829+00:00",
  "account": {
   "id": "17841471920376046",
   "followers_count": 13,
   "follows_count": 1,
-  "media_count": 27,
+  "media_count": 28,
   "username": "anek.arthi"
  },
  "online_followers": {},
  "posts": [
+  {
+   "id": "18172022215488544",
+   "caption": "जो रात को सबसे अकेला महसूस करता है, ये रील उसे भेज दो।\n\n'सूना' की सिर्फ़ एक मात्",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dgpg2uhEWIC/",
+   "timestamp": "2026-12-07T13:15:40+0000",
+   "insights": {
+    "views": 119,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
   {
    "id": "17876573436641773",
    "caption": "जो अंदर से अब भी किसी पुराने घाव से जूझ रहा है, ये रील उसे भेज दो।\n\nघाव शब्द में",
@@ -19,7 +40,7 @@
    "permalink": "https://www.instagram.com/reel/Dgm8DqtjB3Y/",
    "timestamp": "2026-12-06T13:15:36+0000",
    "insights": {
-    "views": 138,
+    "views": 160,
     "reach": 0,
     "likes": 0,
     "comments": 0,
