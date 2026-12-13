@@ -1,15 +1,16 @@
 <!-- written weekly by maker/learn.py from reports/insights.json and reports/viral.json; read by every new reel -->
 # What works on this channel
 
-- **Data warning:** only 29 reels, mostly 100 to 1,500 views, from one month. Every pattern below is a hint, not a rule. Saves, reach and watch time all show 0 in the export, so tracking is missing or broken. Nothing can be said about retention or saves until that is fixed.
-- **Fix tracking first.** Check why saved, reach and avg watch time come back as 0. Those are the numbers that would tell you what to do.
-- **MORE: hurt and self-image words (hint).** The four best reels were रूप→रूह (1525 views), गम→गुम (1478), हाल→हल (1394) and रंग→रग (1192). All are about how someone sees or feels about themselves. Abstract virtue or advice words did worse: सब्र→सब (194), धन→धुन (55), रुक→रुख (107), जग→जाग (145).
-- **MORE: hooks that speak to one person's pain.** For example 'तुम्हारे गम में...' or 'तुम्हारा हाल कब से यही हाल है?'. The top three were all direct 'you' hooks, but 'you' hooks also appear among the weakest, so this is not proof.
-- **Hook formula is not a clear winner.** 'One-letter claim' has both the top reel and flops (डर→कर 309 views, सोच→सच 268, जग→जाग 145). 'Sting question' has हाल (1394) and रंग (1192) but also ~10 reels at 107-213 views. The wording and the word matter more than the label.
-- **STOP trusting hook_score.** Score-100 hooks got 1478, 1394, 152, 107 and 55 views. It did not predict results here.
-- **Shares:** the best share counts were on the top reels: हाल 74, रूप 60, गम 45. Small reels like कल (37 shares on 272 views) and सपना (41 on 176) show huge per-1000 rates, but those rates sit on tiny view counts, so don't read them as real strength. 19 of 29 reels have 0 shares.
-- **Length:** the top four ran 32 to 39 s, and the weak ones span the same range (30 to 42 s). No length signal. Don't change it yet.
-- **Caption start:** nearly every caption opens with 'जो ... उसे ये रील भेज दो'. It is used on both winners and flops, so it explains nothing. It is also the only ask being tested. Try a different ask, such as the 'सेव कर लो' on हार→हर (965 views) or a one-word comment ask like on चिंता→चिता (4 comments).
-- **STOP: posting every day at the same minute (about 13:15 UTC).** Views fell after late November, with most reels at 107 to 213. Early-November reels went out at varied hours, so timing may be a factor, but it is mixed up with word choice. Don't conclude yet.
-- **STOP: reels on words with no emotional charge** (धन, रुक, जग) until a hurt-word run is tested.
-- **Experiment for next week (one variable):** pick 4 hurt/self-image words. Keep the same posting time, length, caption ask and style. Change only the hook formula: 2 as a one-letter claim (e.g. 'इस शब्द में बस एक मात्रा बदलो...') and 2 as a sting question (e.g. 'कब से ___ बने बैठे हो?'). Compare views and shares, and treat the result as a hint, not proof.
+- **Read this as hints only.** There are 29 reels, but views are tiny (the channel median is about 194) and only 3 reels passed 1,000. Saves, reach and watch time are 0 on every reel, so they are probably not being tracked. Nothing below says anything about saves or retention.
+- **Word choice looks like the biggest lever (hint).** The top 5 are everyday words about looks, pain, defeat or mood: रूप→रूह (1,526 views), गम→गुम (1,478), हाल→हल (1,395), रंग→रग (1,212), हार→हर (965). The weakest are rarer or abstract words: धन, राज़, जन, जग, थम, सूना (all under 160 views).
+- **Do more:** pick words people say daily, where the changed word is a clear, rhyming idea. The viewer should get the swap in 2 seconds.
+- **Hook score did not predict results.** Five reels scored 100, and their views range from 55 to 1,478. Don't use the score to choose between ideas.
+- **Sting question hooks are mixed.** Two of the top three used one (`तुम्हारा 'हाल' कब से यही हाल है?`, `रंग पर कितनी बार ताना?`). Most of the other 11 landed near or below the median. The two that worked name something specific people get stung about. Weak ones such as `राह कब ख़त्म होगी?` and `साथी ढूंढते रहोगे?` are vague.
+- **One-letter claim hooks** (`सिर्फ़ एक अक्षर बदलो, रूप बन जाए रूह`) range from 1,526 views down to 145. Keep them for words that already feel emotional.
+- **Shares are the real signal here.** The top three got 60, 45 and 74 shares, about 30–53 per 1,000 views. Several reels with 0 shares sat at 100–300 views. The `जो ... है, ये रील उसे भेज दो` caption is on almost every reel, so it does not separate winners from losers. The topic and word decide.
+- **Length shows no clear pattern.** Top reels run 33–39 s, and weak ones sit in the same range. Don't change length yet.
+- **Posting time doesn't explain it.** Nearly everything went out around 13:15 UTC, and the top reels went out at 07:15, 13:16 and 13:37.
+- **Recent slide:** eight of the last nine reels (Dec 1–8) got 179 views or fewer. Only रंग→रग (1,212) did better. Treat this as a warning to change something, not a conclusion.
+- **Stop:** rare or abstract words, vague sting questions, and weak swaps like घाव→चाव, where the new word doesn't carry a lesson.
+- **Unclear:** कल→काल, चिंता→चिता and सपना→अपना have high share and comment rates but only 176–272 views, and no hook was recorded for them. They are too small to trust, but those ideas are worth re-making with a proper hook.
+- **One experiment next week (one variable only):** post 3 reels with the sting-question hook, the same length (32–35 s), the same caption ask and the same posting time. Change only the word: use a very common word like गम, हाल or रंग, in a theme of looks, pain or defeat. Compare the views and shares to the 194-view median.
