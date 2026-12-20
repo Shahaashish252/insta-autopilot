@@ -1,15 +1,15 @@
 {
- "at": "2026-12-13T16:43:30+00:00",
+ "at": "2026-12-20T08:46:25+00:00",
  "accounts": [
   {
    "account": "_navaratan_",
-   "followers": 66307,
-   "median": 1041.0,
+   "followers": 65130,
+   "median": 1063.5,
    "reels": 28
   },
   {
    "account": "its_sanakimotivation",
-   "followers": 1136,
+   "followers": 1133,
    "median": 33.5,
    "reels": 30
   }
@@ -23,39 +23,39 @@
  "outliers": [
   {
    "account": "_navaratan_",
-   "followers": 66307,
-   "multiple": 102.98,
-   "likes": 102495,
-   "comments": 1569,
+   "followers": 65130,
+   "multiple": 102.6,
+   "likes": 104329,
+   "comments": 1594,
    "at": "2026-11-19T13:49:02+0000",
    "caption": "Something different \n\nVoiceover by yashwanth_singhhh",
    "permalink": "https://www.instagram.com/reel/Df7ORlDA607/"
   },
   {
    "account": "_navaratan_",
-   "followers": 66307,
-   "multiple": 42.86,
-   "likes": 44006,
-   "comments": 205,
+   "followers": 65130,
+   "multiple": 44.51,
+   "likes": 46692,
+   "comments": 216,
    "at": "2026-11-19T18:21:41+0000",
    "caption": "Der karte rahoge dur hojayenge 🫂\n\nVoiceover by _navaratan_",
    "permalink": "https://www.instagram.com/reel/Df7tiQ0PEP9/"
   },
   {
    "account": "_navaratan_",
-   "followers": 66307,
-   "multiple": 7.5,
-   "likes": 7571,
-   "comments": 79,
+   "followers": 65130,
+   "multiple": 7.42,
+   "likes": 7646,
+   "comments": 81,
    "at": "2026-11-21T05:14:57+0000",
    "caption": "Bas aapne faislo ke sath khush raho🚀🙌🏻\n\nVoiceover by _navaratan_",
    "permalink": "https://www.instagram.com/reel/Df_dC5-gh4q/"
   },
   {
    "account": "_navaratan_",
-   "followers": 66307,
-   "multiple": 3.8,
-   "likes": 3755,
+   "followers": 65130,
+   "multiple": 3.72,
+   "likes": 3762,
    "comments": 66,
    "at": "2026-11-19T08:31:53+0000",
    "caption": "Reel nhi aapne life ki rail pakdo♥️🚀\n\nVoiceover by _navaratan_",
@@ -63,7 +63,7 @@
   },
   {
    "account": "its_sanakimotivation",
-   "followers": 1136,
+   "followers": 1133,
    "multiple": 2.36,
    "likes": 79,
    "comments": 0,
@@ -73,7 +73,7 @@
   },
   {
    "account": "its_sanakimotivation",
-   "followers": 1136,
+   "followers": 1133,
    "multiple": 2.27,
    "likes": 76,
    "comments": 0,
