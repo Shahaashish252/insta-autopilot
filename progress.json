@@ -1,89 +1,96 @@
 {
- "run_id": "50864360625",
- "run_url": "https://github.com/Shahaashish252/insta-autopilot/actions/runs/50864360625",
- "started": "2026-12-21T18:01:41+00:00",
- "status": "skipped",
+ "run_id": "50968688409",
+ "run_url": "https://github.com/Shahaashish252/insta-autopilot/actions/runs/50968688409",
+ "started": "2026-12-22T04:04:36+00:00",
+ "status": "running",
  "stages": [
   {
    "key": "setup",
    "label": "Set up the studio",
    "about": "ffmpeg, the renderer, Claude Code",
-   "state": "done",
-   "started": "2026-12-21T18:01:41+00:00",
-   "ended": "2026-12-21T18:02:37+00:00",
-   "detail": "ffmpeg, renderer, Claude Code"
+   "state": "running",
+   "started": "2026-12-22T04:04:36+00:00"
   },
   {
    "key": "numbers",
    "label": "Channel numbers and best time",
    "about": "fresh views, the posting slot",
-   "state": "done",
-   "started": "2026-12-21T18:02:43+00:00",
-   "ended": "2026-12-21T18:04:08+00:00",
-   "detail": "slots: 19:00 IST (set by you: one reel a day at 7:00 PM Nepal time (6:45 PM IST))"
+   "state": "waiting"
   },
   {
    "key": "write",
    "label": "Claude writes the reel",
    "about": "picks a new word, the hook, the script and the caption; checked against the rules",
-   "state": "skipped"
+   "state": "waiting"
   },
   {
    "key": "voice",
    "label": "Voice",
    "about": "every line spoken by hi-IN-SwaraNeural",
-   "state": "skipped"
+   "state": "waiting"
   },
   {
    "key": "speech",
    "label": "Speech check",
    "about": "Whisper listens back to every line",
-   "state": "skipped"
+   "state": "waiting"
   },
   {
    "key": "timing",
    "label": "Timing",
    "about": "when each word, matra and pencil stroke happens",
-   "state": "skipped"
+   "state": "waiting"
   },
   {
    "key": "music",
    "label": "Music and sound",
    "about": "guitar, bass, pencil, whooshes; mixed under the voice",
-   "state": "skipped"
+   "state": "waiting"
   },
   {
    "key": "reading",
    "label": "Reading check",
    "about": "every written line long enough on screen to read",
-   "state": "skipped"
+   "state": "waiting"
   },
   {
    "key": "picture",
    "label": "Picture",
    "about": "1080×1920, 30 fps, frame by frame",
-   "state": "skipped"
+   "state": "waiting"
   },
   {
    "key": "master",
    "label": "Master, subtitles, cover",
    "about": "loudness −14 LUFS, Hindi .srt, cover frame",
-   "state": "skipped"
+   "state": "waiting"
   },
   {
    "key": "upload",
    "label": "Upload",
    "about": "the video to the media release",
-   "state": "skipped"
+   "state": "waiting"
   },
   {
    "key": "queued",
    "label": "Scheduled",
    "about": "queued at the next best time",
-   "state": "skipped"
+   "state": "waiting"
   }
  ],
  "history": [
+  {
+   "run_id": "50864360625",
+   "run_url": "https://github.com/Shahaashish252/insta-autopilot/actions/runs/50864360625",
+   "started": "2026-12-21T18:01:41+00:00",
+   "updated": "2026-12-21T18:04:10+00:00",
+   "status": "skipped",
+   "word": null,
+   "hook": null,
+   "publish_at": null,
+   "detail": "3 approved reels are already waiting (max 3); nothing to make",
+   "took": 149.0
+  },
   {
    "run_id": "50714592213",
    "run_url": "https://github.com/Shahaashish252/insta-autopilot/actions/runs/50714592213",
@@ -251,22 +258,7 @@
    "publish_at": null,
    "detail": "3 approved reels are already waiting (max 3); nothing to make",
    "took": 158.0
-  },
-  {
-   "run_id": "49270180463",
-   "run_url": "https://github.com/Shahaashish252/insta-autopilot/actions/runs/49270180463",
-   "started": "2026-12-14T10:56:34+00:00",
-   "updated": "2026-12-14T10:58:46+00:00",
-   "status": "skipped",
-   "word": null,
-   "hook": null,
-   "publish_at": null,
-   "detail": "3 approved reels are already waiting (max 3); nothing to make",
-   "took": 132.0
   }
  ],
- "updated": "2026-12-21T18:04:10+00:00",
- "detail": "3 approved reels are already waiting (max 3); nothing to make",
- "ended": "2026-12-21T18:04:10+00:00",
- "took": 149.0
+ "updated": "2026-12-22T04:04:36+00:00"
 }
