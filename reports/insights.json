@@ -1,9 +1,9 @@
 {
- "at": "2026-12-25T15:54:52.966655+00:00",
+ "at": "2026-12-25T18:45:43.674021+00:00",
  "account": {
   "id": "17841471920376046",
   "followers_count": 13,
-  "follows_count": 1,
+  "follows_count": 2,
   "media_count": 29,
   "username": "anek.arthi"
  },
@@ -307,15 +307,15 @@
    "id": "18120038291017136",
    "caption": "जो अपना गम किसी को नहीं बताता, और अंदर ही अंदर टूटता है, ये रील उसे भेज दो।\n\nगम ",
    "comments_count": 2,
-   "like_count": 11,
+   "like_count": 12,
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "permalink": "https://www.instagram.com/reel/Df9vbWXCuOk/",
    "timestamp": "2026-11-20T13:16:30+0000",
    "insights": {
-    "views": 1478,
+    "views": 1479,
     "reach": 0,
-    "likes": 11,
+    "likes": 12,
     "comments": 2,
     "shares": 45,
     "saved": 0,
