@@ -1,10 +1,10 @@
 <!-- written weekly by maker/learn.py from reports/insights.json and reports/viral.json; read by every new reel -->
 # Hook formulas working in the niche now
 
-- **Data caveat:** only caption starts were collected, so I'm guessing formulas from a few words. Four of the six outliers come from one account (_navaratan_), so this is a narrow sample. The biggest multiple (102.6×) is a bare 'something different' caption plus a voiceover credit. It probably reflects the audio or video, which I can't see, so I'm not rating it as a formula.
-- **Consequence warning (most promising).** Shape: 'अगर तुम ___ करते रहोगे, तो ___ हो जाओगे।' It travels because it names a habit the viewer recognises and gives a clear price for it, so people forward it to a friend who does the same. It reached 44.5× on that account. It fits our word-play well, for example 'देर' → 'दूर' style pairs where the changed letter is the consequence.
-- **Rhyming swap of a familiar thing for a better one.** Shape: '___ नहीं, ज़िंदगी की ___ पकड़ो।', swapping one familiar word for a similar-sounding one with more meaning. It travels because the sound-alike pair is easy to remember and share. It reached 3.7×. It is the closest to our own word-play, so it is the easiest one to borrow in spirit.
-- **Permission to be content.** Shape: 'बस ___ के साथ खुश रहो।' It travels because it is a gentle, saveable reassurance and a good message to send when a friend is anxious. It reached 7.4×. Try it as the closing line of a reel, not as the hook.
-- **Curiosity teaser (low confidence).** Shape: 'कुछ अलग ___।' with no promise of what comes next. It travels on curiosity alone, but I can't tell whether the caption or the clip did the work. Test it only as a cheap experiment.
-- **Numbered dedication series (weak).** Shape: 'दिन ___/100: यह उनके नाम जो ___।' It reached only about 2.3× on a 1,133-follower account. The pull comes from a personal dedication, a mother in these examples, plus visible progress through the series. It's a hint at most.
-- **Language note:** the outliers write in Roman Hindi (Hinglish) while we write in Devanagari. This is a hint only, but it could be tested later as its own single-variable experiment.
+- **Limit:** these come from only 6 outliers across 2 accounts, and only caption starts were collected. Spoken hooks and visuals are unknown, so the templates below are guesses to test.
+- **Delay has a cost** (seen at 52×): 'अगर ___ टालते रहे, तो ___ दूर हो जाएगा।' Example: 'बात टालते रहे, तो अपना ही पराया लगेगा।' It may travel because it gives people a gentle way to nudge someone.
+- **Permission and reassurance** (seen at 8×): 'अपने ___ पर भरोसा रखो, ___ ज़रूरी नहीं।' Example: 'अपनी रफ़्तार पर भरोसा रखो, सबसे आगे होना ज़रूरी नहीं।' It may travel because sharing it says something kind about the sender or receiver.
+- **Parent devotion** (two reels at about 2.3×, one small account): 'दुनिया ___ तक साथ है, माँ ___ तक।' It may travel because it is easy to send to family.
+- **Personal promise** (same account): 'एक दिन ___ के लिए ___ करके दिखाऊँगा।' It lets viewers claim the line as their own vow.
+- **Numbered daily challenge** (same account): 'दिन ___/___: आज का शब्द ___।' It may give people a reason to follow for the next one. The data doesn't show whether it adds followers.
+- **No readable formula:** the biggest outlier (113×) has a generic caption. Watch that reel and note its first 3 seconds, voice and visuals before drawing any lesson.

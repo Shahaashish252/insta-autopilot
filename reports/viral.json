@@ -1,15 +1,15 @@
 {
- "at": "2026-12-20T08:46:25+00:00",
+ "at": "2026-12-27T09:29:02+00:00",
  "accounts": [
   {
    "account": "_navaratan_",
-   "followers": 65130,
-   "median": 1063.5,
-   "reels": 28
+   "followers": 63773,
+   "median": 962,
+   "reels": 27
   },
   {
    "account": "its_sanakimotivation",
-   "followers": 1133,
+   "followers": 1129,
    "median": 33.5,
    "reels": 30
   }
@@ -23,49 +23,39 @@
  "outliers": [
   {
    "account": "_navaratan_",
-   "followers": 65130,
-   "multiple": 102.6,
-   "likes": 104329,
-   "comments": 1594,
+   "followers": 63773,
+   "multiple": 113.24,
+   "likes": 104144,
+   "comments": 1597,
    "at": "2026-11-19T13:49:02+0000",
    "caption": "Something different \n\nVoiceover by yashwanth_singhhh",
    "permalink": "https://www.instagram.com/reel/Df7ORlDA607/"
   },
   {
    "account": "_navaratan_",
-   "followers": 65130,
-   "multiple": 44.51,
-   "likes": 46692,
-   "comments": 216,
+   "followers": 63773,
+   "multiple": 52.08,
+   "likes": 49420,
+   "comments": 226,
    "at": "2026-11-19T18:21:41+0000",
    "caption": "Der karte rahoge dur hojayenge 🫂\n\nVoiceover by _navaratan_",
    "permalink": "https://www.instagram.com/reel/Df7tiQ0PEP9/"
   },
   {
    "account": "_navaratan_",
-   "followers": 65130,
-   "multiple": 7.42,
-   "likes": 7646,
+   "followers": 63773,
+   "multiple": 8.22,
+   "likes": 7662,
    "comments": 81,
    "at": "2026-11-21T05:14:57+0000",
    "caption": "Bas aapne faislo ke sath khush raho🚀🙌🏻\n\nVoiceover by _navaratan_",
    "permalink": "https://www.instagram.com/reel/Df_dC5-gh4q/"
   },
   {
-   "account": "_navaratan_",
-   "followers": 65130,
-   "multiple": 3.72,
-   "likes": 3762,
-   "comments": 66,
-   "at": "2026-11-19T08:31:53+0000",
-   "caption": "Reel nhi aapne life ki rail pakdo♥️🚀\n\nVoiceover by _navaratan_",
-   "permalink": "https://www.instagram.com/reel/Df6ppX6g48-/"
-  },
-  {
    "account": "its_sanakimotivation",
-   "followers": 1133,
-   "multiple": 2.36,
-   "likes": 79,
+   "followers": 1129,
+   "multiple": 2.3,
+   "likes": 77,
    "comments": 0,
    "at": "2026-09-24T14:32:02+0000",
    "caption": "46/100 ✅ \"Maa ka pyar hi bas aakhiri tak chalta hai...\" ❤️\n\n​Aaj public place mein video banane ka 20va din hai. Yeh shayari un doston ke naam jinhe lagta hai ki wo zindagi ki is bheed mein akele pad gaye hain. Duniya ke rishte shayad ameeri aur matlab tak hi chalte hain, par ek Maa ka pyaar hi hai ",
@@ -73,13 +63,23 @@
   },
   {
    "account": "its_sanakimotivation",
-   "followers": 1133,
+   "followers": 1129,
    "multiple": 2.27,
    "likes": 76,
    "comments": 0,
    "at": "2026-09-26T08:18:05+0000",
    "caption": "​47/100 ✅ \"Ek din duniya ki sari khushiyaan tere kadmon me rakhunga maa...\" ❤️✨\n\n​Aaj 100 Videos Challenge ka 47va din hai, aur public place se shoot hui aaj ki yeh video meri Maa ke naam. Ek din apni maa ke sapne poore karne aur unhe saari khushiyan dene ka wada hi sabse badi taqat hota hai.\n\n​Agar",
    "permalink": "https://www.instagram.com/reel/Ddvlirnuq5y/"
+  },
+  {
+   "account": "_navaratan_",
+   "followers": 63773,
+   "multiple": 2.1,
+   "likes": 1986,
+   "comments": 11,
+   "at": "2026-11-20T09:47:05+0000",
+   "caption": "Bebas nhi aaj bas 🙌🏻\n\nBoiveover by _navaratan_",
+   "permalink": "https://www.instagram.com/reel/Df9Xcw1AvXZ/"
   }
  ]
 }
