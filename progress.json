@@ -1,26 +1,21 @@
 {
- "run_id": "52366829971",
- "run_url": "https://github.com/Shahaashish252/insta-autopilot/actions/runs/52366829971",
- "started": "2026-12-28T19:17:30+00:00",
+ "run_id": "52451520792",
+ "run_url": "https://github.com/Shahaashish252/insta-autopilot/actions/runs/52451520792",
+ "started": "2026-12-29T04:48:52+00:00",
  "status": "running",
  "stages": [
   {
    "key": "setup",
    "label": "Set up the studio",
    "about": "ffmpeg, the renderer, Claude Code",
-   "state": "done",
-   "started": "2026-12-28T19:17:30+00:00",
-   "ended": "2026-12-28T19:18:26+00:00",
-   "detail": "ffmpeg, renderer, Claude Code"
+   "state": "running",
+   "started": "2026-12-29T04:48:52+00:00"
   },
   {
    "key": "numbers",
    "label": "Channel numbers and best time",
    "about": "fresh views, the posting slot",
-   "state": "done",
-   "started": "2026-12-28T19:18:32+00:00",
-   "ended": "2026-12-28T19:19:57+00:00",
-   "detail": "slots: 19:00 IST (set by you: one reel a day at 7:00 PM Nepal time (6:45 PM IST))"
+   "state": "waiting"
   },
   {
    "key": "write",
@@ -84,6 +79,18 @@
   }
  ],
  "history": [
+  {
+   "run_id": "52366829971",
+   "run_url": "https://github.com/Shahaashish252/insta-autopilot/actions/runs/52366829971",
+   "started": "2026-12-28T19:17:30+00:00",
+   "updated": "2026-12-28T19:19:57+00:00",
+   "status": "running",
+   "word": null,
+   "hook": null,
+   "publish_at": null,
+   "detail": null,
+   "took": null
+  },
   {
    "run_id": "52214469409",
    "run_url": "https://github.com/Shahaashish252/insta-autopilot/actions/runs/52214469409",
@@ -251,19 +258,7 @@
    "publish_at": null,
    "detail": "3 approved reels are already waiting (max 3); nothing to make",
    "took": 149.0
-  },
-  {
-   "run_id": "50714592213",
-   "run_url": "https://github.com/Shahaashish252/insta-autopilot/actions/runs/50714592213",
-   "started": "2026-12-21T02:29:29+00:00",
-   "updated": "2026-12-21T02:31:33+00:00",
-   "status": "skipped",
-   "word": null,
-   "hook": null,
-   "publish_at": null,
-   "detail": "3 approved reels are already waiting (max 3); nothing to make",
-   "took": 124.0
   }
  ],
- "updated": "2026-12-28T19:19:57+00:00"
+ "updated": "2026-12-29T04:48:52+00:00"
 }
