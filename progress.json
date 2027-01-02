@@ -17,8 +17,10 @@
    "key": "numbers",
    "label": "Channel numbers and best time",
    "about": "fresh views, the posting slot",
-   "state": "running",
-   "started": "2027-01-02T03:38:16+00:00"
+   "state": "done",
+   "started": "2027-01-02T03:38:16+00:00",
+   "ended": "2027-01-02T03:39:48+00:00",
+   "detail": "slots: 19:00 IST (set by you: one reel a day at 7:00 PM Nepal time (6:45 PM IST))"
   },
   {
    "key": "write",
@@ -263,5 +265,5 @@
    "took": 129.0
   }
  ],
- "updated": "2027-01-02T03:38:16+00:00"
+ "updated": "2027-01-02T03:39:48+00:00"
 }
